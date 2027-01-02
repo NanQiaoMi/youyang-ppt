@@ -1,0 +1,486 @@
+{
+  "deck": "m42-fossil-meeting-notes",
+  "canvas": "ppt169",
+  "language": "zh-CN",
+  "motion_language": "claude",
+  "slides": [
+    {
+      "id": "01_cover",
+      "role": "cover",
+      "archetype": "cover-hero",
+      "message": "本周产品会：日活下滑，四项行动。",
+      "content_units": [
+        "u03",
+        "u16"
+      ],
+      "fit_reason": "四根立着的骨头，最右一根是金色。",
+      "content": {
+        "headline": "四根骨头，一人接一根",
+        "support": [
+          "周三产品会纪要",
+          "日活下滑与四项行动"
+        ]
+      },
+      "hierarchy": [
+        "headline",
+        "subtitle"
+      ],
+      "density": "anchor",
+      "images": [],
+      "motion": {
+        "units": [
+          {
+            "id": "headline",
+            "role": "hero"
+          },
+          {
+            "id": "subtitle",
+            "role": "secondary"
+          }
+        ],
+        "transition": "default",
+        "why": "开场"
+      },
+      "notes": "这周日活掉了；会上定了四件事，一人接一根。",
+      "copy": {
+        "headline": "四根骨头，一人接一根",
+        "hero": "一人接一根",
+        "support": [
+          "周三产品会纪要",
+          "日活下滑与四项行动"
+        ],
+        "emphasis": []
+      },
+      "design_intent": {
+        "focal": "一人接一根",
+        "feeling": "冷静",
+        "reading_path": "hero→media→support",
+        "whitespace": "balanced"
+      },
+      "visual": {
+        "carrier": "diagram",
+        "job": "四根立着的骨头，最右一根是金色"
+      }
+    },
+    {
+      "id": "02_drop",
+      "role": "content",
+      "archetype": "big-kpi",
+      "message": "日活 3.2 万，比前一周掉了 9%，主要在安卓。",
+      "content_units": [
+        "u03"
+      ],
+      "fit_reason": "十一枚螺形化石，最后一枚只剩凹印。",
+      "content": {
+        "headline": "日活掉了，只剩 3.2 万",
+        "support": [
+          "主要在安卓，iOS 基本持平"
+        ]
+      },
+      "hierarchy": [
+        "number",
+        "headline",
+        "detail"
+      ],
+      "density": "breathing",
+      "images": [],
+      "motion": {
+        "units": [
+          {
+            "id": "number",
+            "role": "hero"
+          },
+          {
+            "id": "headline",
+            "role": "secondary"
+          },
+          {
+            "id": "detail",
+            "role": "supporting"
+          }
+        ],
+        "transition": "default",
+        "why": "先看掉了多少"
+      },
+      "notes": "原来有十一枚，少了一枚，大约就是 9%。",
+      "copy": {
+        "headline": "日活掉了，只剩 3.2 万",
+        "hero": "9%",
+        "support": [
+          "主要在安卓，iOS 基本持平"
+        ],
+        "emphasis": []
+      },
+      "design_intent": {
+        "focal": "9%",
+        "feeling": "紧张",
+        "reading_path": "hero→media→support",
+        "whitespace": "balanced"
+      },
+      "visual": {
+        "carrier": "diagram",
+        "job": "十一枚螺形化石，最后一枚只剩凹印"
+      }
+    },
+    {
+      "id": "03_cause",
+      "role": "content",
+      "archetype": "before-after",
+      "message": "4.8 版把打卡入口挪进二级菜单，打卡人数从 1.1 万降到约 5,400。",
+      "content_units": [
+        "u04",
+        "u05",
+        "u06",
+        "u07"
+      ],
+      "fit_reason": "两根骨头，右边那根只有一半长。",
+      "content": {
+        "headline": "入口一挪，短了一半",
+        "support": [
+          "1.1 万人：入口在首页",
+          "约 5,400 人：4.8 版挪进二级菜单",
+          "当时挪走，是因为首页太挤；下周单独开会谈改版",
+          "同期竞品也有活动，大家认为影响小一些"
+        ]
+      },
+      "hierarchy": [
+        "after",
+        "numbers-chart",
+        "headline",
+        "why",
+        "rival"
+      ],
+      "density": "breathing",
+      "images": [],
+      "motion": {
+        "units": [
+          {
+            "id": "after",
+            "role": "hero"
+          },
+          {
+            "id": "numbers-chart",
+            "role": "secondary"
+          },
+          {
+            "id": "headline",
+            "role": "supporting"
+          },
+          {
+            "id": "why",
+            "role": "supporting"
+          },
+          {
+            "id": "rival",
+            "role": "supporting"
+          }
+        ],
+        "transition": "default",
+        "why": "说主要原因"
+      },
+      "notes": "骨头多长就是多少人打卡，挪走以后只剩一半。",
+      "copy": {
+        "headline": "入口一挪，短了一半",
+        "hero": "5,400",
+        "support": [
+          "1.1 万人：入口在首页",
+          "约 5,400 人：4.8 版挪进二级菜单",
+          "当时挪走，是因为首页太挤；下周单独开会谈改版",
+          "同期竞品也有活动，大家认为影响小一些"
+        ],
+        "emphasis": []
+      },
+      "design_intent": {
+        "focal": "5,400",
+        "feeling": "紧张",
+        "reading_path": "hero→media→support",
+        "whitespace": "balanced"
+      },
+      "visual": {
+        "carrier": "diagram",
+        "job": "两根骨头，右边那根只有一半长"
+      }
+    },
+    {
+      "id": "04_price",
+      "role": "content",
+      "archetype": "two-column-compare",
+      "message": "价格要划 4 屏才看到；决定做 A/B，方案 B 价格放第一屏，跑两周。",
+      "content_units": [
+        "u08",
+        "u09",
+        "u10",
+        "u11"
+      ],
+      "fit_reason": "四枚化石，前三枚只有凹印，第四枚是金色。",
+      "content": {
+        "headline": "挖到第四层，才看见价格",
+        "support": [
+          "付费会员 2,870 人，转化率 1.8%，行业平均约 3%",
+          "方案 B：价格放第一屏",
+          "做 A/B，跑两周，看转化",
+          "也有人担心：直接放会吓跑人"
+        ]
+      },
+      "hierarchy": [
+        "rate",
+        "headline",
+        "after",
+        "before",
+        "screens-diagram"
+      ],
+      "density": "breathing",
+      "images": [],
+      "motion": {
+        "units": [
+          {
+            "id": "rate",
+            "role": "hero"
+          },
+          {
+            "id": "headline",
+            "role": "secondary"
+          },
+          {
+            "id": "after",
+            "role": "supporting"
+          },
+          {
+            "id": "before",
+            "role": "supporting"
+          },
+          {
+            "id": "screens-diagram",
+            "role": "supporting"
+          }
+        ],
+        "transition": "default",
+        "why": "说第二件放错的"
+      },
+      "notes": "现在要走到第四屏才看到价格，方案 B 放到第一屏，两周后看数。",
+      "copy": {
+        "headline": "挖到第四层，才看见价格",
+        "hero": "1.8%",
+        "support": [
+          "付费会员 2,870 人，转化率 1.8%，行业平均约 3%",
+          "方案 B：价格放第一屏",
+          "做 A/B，跑两周，看转化",
+          "也有人担心：直接放会吓跑人"
+        ],
+        "emphasis": []
+      },
+      "design_intent": {
+        "focal": "1.8%",
+        "feeling": "专注",
+        "reading_path": "hero→media→support",
+        "whitespace": "balanced"
+      },
+      "visual": {
+        "carrier": "diagram",
+        "job": "四枚化石，前三枚只有凹印，第四枚是金色"
+      }
+    },
+    {
+      "id": "05_sync",
+      "role": "content",
+      "archetype": "big-kpi",
+      "message": "“无法同步”投诉上周 46 条，平时约 10 条，周五前修好。",
+      "content_units": [
+        "u12"
+      ],
+      "fit_reason": "四十六枚化石，前十枚只有凹印。",
+      "content": {
+        "headline": "“无法同步”，一条一枚化石",
+        "support": [
+          "平时一周约 10 条",
+          "服务器迁移留下的，周五前修好"
+        ]
+      },
+      "hierarchy": [
+        "number",
+        "headline",
+        "detail"
+      ],
+      "density": "breathing",
+      "images": [],
+      "motion": {
+        "units": [
+          {
+            "id": "number",
+            "role": "hero"
+          },
+          {
+            "id": "headline",
+            "role": "secondary"
+          },
+          {
+            "id": "detail",
+            "role": "supporting"
+          }
+        ],
+        "transition": "default",
+        "why": "说第三个问题"
+      },
+      "notes": "一枚是一条投诉，凹下去的是平时就有的，其余三十六枚都是多出来的。",
+      "copy": {
+        "headline": "“无法同步”，一条一枚化石",
+        "hero": "46",
+        "support": [
+          "平时一周约 10 条",
+          "服务器迁移留下的，周五前修好"
+        ],
+        "emphasis": []
+      },
+      "design_intent": {
+        "focal": "46",
+        "feeling": "紧张",
+        "reading_path": "hero→media→support",
+        "whitespace": "balanced"
+      },
+      "visual": {
+        "carrier": "diagram",
+        "job": "四十六枚化石，前十枚只有凹印"
+      }
+    },
+    {
+      "id": "06_todo",
+      "role": "content",
+      "archetype": "feature-grid",
+      "message": "四项行动，一人一项。",
+      "content_units": [
+        "u16"
+      ],
+      "fit_reason": "四组化石，数目不一样。",
+      "content": {
+        "headline": "四项待办，一人几枚",
+        "support": [
+          "小雯 周五前：打卡入口回首页，先出两个版本",
+          "老周 周五前：修好同步问题，修完发公告",
+          "阿杰 下周一：付费页 A/B 上线，方案 B 价格放第一屏",
+          "Mia 下周二：约设计开会，专谈首页改版"
+        ]
+      },
+      "hierarchy": [
+        "headline",
+        "people-diagram",
+        "item-1",
+        "item-2",
+        "item-3",
+        "item-4"
+      ],
+      "density": "breathing",
+      "images": [],
+      "motion": {
+        "units": [
+          {
+            "id": "headline",
+            "role": "hero"
+          },
+          {
+            "id": "people-diagram",
+            "role": "secondary"
+          },
+          {
+            "id": "item-1",
+            "role": "supporting"
+          },
+          {
+            "id": "item-2",
+            "role": "supporting"
+          },
+          {
+            "id": "item-3",
+            "role": "supporting"
+          },
+          {
+            "id": "item-4",
+            "role": "supporting"
+          }
+        ],
+        "transition": "default",
+        "why": "分给谁做"
+      },
+      "notes": "四件事按日期排，化石越少，日子越近。",
+      "copy": {
+        "headline": "四项待办，一人几枚",
+        "hero": "一人",
+        "support": [
+          "小雯 周五前：打卡入口回首页，先出两个版本",
+          "老周 周五前：修好同步问题，修完发公告",
+          "阿杰 下周一：付费页 A/B 上线，方案 B 价格放第一屏",
+          "Mia 下周二：约设计开会，专谈首页改版"
+        ],
+        "emphasis": []
+      },
+      "design_intent": {
+        "focal": "一人",
+        "feeling": "专注",
+        "reading_path": "hero→media→support",
+        "whitespace": "balanced"
+      },
+      "visual": {
+        "carrier": "diagram",
+        "job": "四组化石，数目不一样"
+      }
+    },
+    {
+      "id": "07_close",
+      "role": "ending",
+      "archetype": "closing-cta",
+      "message": "下周三同一时间，先看这四件。",
+      "content_units": [
+        "u14",
+        "u15",
+        "u16"
+      ],
+      "fit_reason": "一副完整的骨架，头骨是金色的。",
+      "content": {
+        "headline": "下周三，整副拼好",
+        "support": [
+          "同一时间开会，先看这四件",
+          "Q4 目标日活 4 万，到时再定"
+        ]
+      },
+      "hierarchy": [
+        "headline",
+        "subtitle"
+      ],
+      "density": "anchor",
+      "images": [],
+      "motion": {
+        "units": [
+          {
+            "id": "headline",
+            "role": "hero"
+          },
+          {
+            "id": "subtitle",
+            "role": "secondary"
+          }
+        ],
+        "transition": "default",
+        "why": "约下次"
+      },
+      "notes": "四件都做完，这一轮才算完，下周三整副拼好。",
+      "copy": {
+        "headline": "下周三，整副拼好",
+        "hero": "整副拼好",
+        "support": [
+          "同一时间开会，先看这四件",
+          "Q4 目标日活 4 万，到时再定"
+        ],
+        "emphasis": []
+      },
+      "design_intent": {
+        "focal": "整副拼好",
+        "feeling": "冷静",
+        "reading_path": "hero→media→support",
+        "whitespace": "balanced"
+      },
+      "visual": {
+        "carrier": "diagram",
+        "job": "一副完整的骨架，头骨是金色的"
+      }
+    }
+  ]
+}

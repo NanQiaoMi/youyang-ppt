@@ -1,0 +1,88 @@
+{
+  "metrics_version": 1,
+  "case": "meeting-notes",
+  "deck": "meeting-notes",
+  "pipeline_sha": "fd8a88ff",
+  "style": "麻将",
+  "structure": {
+    "slide_count": 7,
+    "in_brief_range": true,
+    "storyboard_errors": 0,
+    "distinct_archetypes": 6,
+    "diversity_ratio": 0.86,
+    "diversity_floor_met": true,
+    "max_same_archetype_run": 1,
+    "density_counts": {
+      "anchor": 2,
+      "breathing": 5,
+      "dense": 0
+    },
+    "max_dense_run": 0,
+    "headlines_over_limit": []
+  },
+  "content": {
+    "screen_source": "svg",
+    "must_keep": {
+      "total": 6,
+      "covered": 6,
+      "rate": 1.0,
+      "items": [
+        {
+          "item": "日活 3.2 万，比前一周掉 9%，主要在安卓",
+          "covered": true,
+          "missing_numbers": [],
+          "text_overlap": 1.0
+        },
+        {
+          "item": "主因：4.8 版把每日打卡入口挪到二级菜单，打卡人数从 1.1 万降到约 5,400",
+          "covered": true,
+          "missing_numbers": [],
+          "text_overlap": 0.7
+        },
+        {
+          "item": "付费会员 2,870 人，转化率 1.8%，行业约 3%",
+          "covered": true,
+          "missing_numbers": [],
+          "text_overlap": 1.0
+        },
+        {
+          "item": "付费页 A/B：方案 B 价格放第一屏，跑两周",
+          "covered": true,
+          "missing_numbers": [],
+          "text_overlap": 1.0
+        },
+        {
+          "item": "同步投诉上周 46 条（平时约 10 条），周五前修复",
+          "covered": true,
+          "missing_numbers": [],
+          "text_overlap": 0.82
+        },
+        {
+          "item": "四项待办及负责人：小雯、阿杰、老周、Mia",
+          "covered": true,
+          "missing_numbers": [],
+          "text_overlap": 0.64
+        }
+      ]
+    },
+    "number_trace": {
+      "total": 10,
+      "traced": 10,
+      "rate": 1.0,
+      "untraced": []
+    },
+    "archetype_fit_flags": []
+  },
+  "lint": {
+    "errors": 0,
+    "warnings": 0,
+    "by_code": {}
+  },
+  "visual_review": {
+    "passed": true,
+    "deck_avg": 4.89,
+    "first_round_deck_avg": 4.89,
+    "rounds": 1,
+    "min_dimension_score": 4
+  }
+}

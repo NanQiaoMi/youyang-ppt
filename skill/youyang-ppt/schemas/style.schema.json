@@ -576,6 +576,24 @@
             "approach": {
               "type": "number"
             },
+            "one-tile-short": {
+              "type": "number"
+            },
+            "piece-it-back": {
+              "type": "number"
+            },
+            "one-note-each": {
+              "type": "number"
+            },
+            "draw-to-teach": {
+              "type": "number"
+            },
+            "close-first": {
+              "type": "number"
+            },
+            "leave-it-empty": {
+              "type": "number"
+            },
             "party-night": {
               "type": "number"
             },

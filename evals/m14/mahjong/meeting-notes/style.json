@@ -1,0 +1,189 @@
+{
+  "name": "麻将",
+  "description": "一副牌齐了十几张，就差手里这一张。",
+  "preset": "mahjong",
+  "tier": "flagship",
+  "dna_doc": "references/styles/mahjong.md",
+  "engine": {
+    "visual_style": "vintage-poster",
+    "mode": "narrative"
+  },
+  "palette": {
+    "bg": "#F6B8A0",
+    "text": "#26221F",
+    "muted": "#5B3A30",
+    "accent": "#A3131F",
+    "surface": "#FFF9EA",
+    "border": "#783B2D"
+  },
+  "grid": {
+    "columns": 12,
+    "margin_x": 64,
+    "margin_y": 56,
+    "gutter": 24,
+    "baseline": 8
+  },
+  "type": {
+    "latin": "Inter",
+    "cjk": "Noto Sans SC",
+    "title_weight": 900,
+    "scale": 1.4,
+    "body_px": 28,
+    "roles": {
+      "display": {
+        "family": "Inter, Noto Sans SC",
+        "fallback": "PingFang SC, Microsoft YaHei, sans-serif",
+        "weight": 900,
+        "tracking": 0,
+        "line_height": 1.28,
+        "size_px": 104
+      },
+      "heading": {
+        "family": "Inter, Noto Sans SC",
+        "fallback": "PingFang SC, Microsoft YaHei, sans-serif",
+        "weight": 900,
+        "tracking": 0,
+        "line_height": 1.35,
+        "size_px": 52
+      },
+      "body": {
+        "family": "Inter, Noto Sans SC",
+        "fallback": "PingFang SC, Microsoft YaHei, sans-serif",
+        "tracking": 0,
+        "weight": 500,
+        "size_px": 28,
+        "line_height": 1.45
+      },
+      "numeric": {
+        "family": "Inter, Noto Sans SC",
+        "fallback": "PingFang SC, Microsoft YaHei, sans-serif",
+        "weight": 900,
+        "tracking": 0,
+        "line_height": 1.0,
+        "size_px": 216
+      },
+      "caption": {
+        "family": "Inter, Noto Sans SC",
+        "fallback": "PingFang SC, Microsoft YaHei, sans-serif",
+        "tracking": 0,
+        "weight": 400,
+        "size_px": 22,
+        "line_height": 1.4
+      }
+    }
+  },
+  "shape_language": "浅桃粉底，下面一条深一点的桌面，立着一排象牙白的麻将牌，牌顶露出绿色的背，中间空着一格虚线框，右上方一张放大的七筒斜着落下来；左上空着；平涂；不用渐变、照片质感、模糊阴影、描边",
+  "image_direction": "Flat vector illustration of a row of ivory mahjong tiles with green backs standing on a darker peach table, one place in the row left as a dashed outline, a single large tile with seven circles tilting down from the upper right, on a light peach background; the upper left empty for text, flat colours, no gradients, no photo texture, no outlines, no lettering.",
+  "image_edge_fade": false,
+  "signature_moves": [
+    "牌上几个圈，数就是几",
+    "缺的那张留一个虚线框",
+    "牌摞多高，数就有多大",
+    "扣着的是还没有的",
+    "要紧的那摞是红背"
+  ],
+  "forbidden": [
+    "禁止出现筹码、钱和赌博的说法",
+    "禁止牌面画错张数",
+    "禁止字压在牌上",
+    "禁止渐变、照片质感、模糊阴影和描边",
+    "禁止满页小图案当底纹",
+    "禁止正文小于 26px、注脚小于 22px"
+  ],
+  "motion_language": "claude",
+  "reference_images": [],
+  "kit": {
+    "order": 147,
+    "summary": "一副就差一张的牌：适合讲季度冲刺、团队配合、凑齐最后一环",
+    "chart": {
+      "context": "#C97A62",
+      "context_line": "#5B3A30",
+      "context_ramp": [
+        "#FFF9EA",
+        "#FBDCCB",
+        "#DF9A82",
+        "#5B3A30"
+      ],
+      "bar_max": 48.0,
+      "rx": 0.0,
+      "focus_size": 36.0,
+      "line_width": 3.0,
+      "grid_lines": 0,
+      "baseline": "text",
+      "baseline_width": 1.5,
+      "max_items": 6
+    },
+    "diagram": {
+      "marker": "circle",
+      "link_width": 3
+    },
+    "centered": false,
+    "vertical_titles": false,
+    "stage_titles": false,
+    "stage_light": false,
+    "icons": false,
+    "soft_image_edge": false,
+    "max_photos": 0,
+    "max_cutouts": 1,
+    "set_direction": "Shared set: ivory mahjong tiles with green backs, circles, bamboo sticks, a square green table seen from above, on light peach, no money, no chips",
+    "recommend": {
+      "polish": -2,
+      "credit": -0.5,
+      "case-study": 0.5,
+      "exec-report": -2,
+      "keynote": 0.5,
+      "few-numbers": 0.5,
+      "some-data": -0.5,
+      "dense-data": -2.5,
+      "formal": -3,
+      "history": -0.5,
+      "mend": -0.5,
+      "culture": -1,
+      "growth": -0.5,
+      "gala": -0.5,
+      "product-launch": -0.5,
+      "training": 0.5,
+      "tech-talk": -1.5,
+      "pitch": -0.5,
+      "game": -2,
+      "howto": -0.5,
+      "young": 0.5,
+      "school": -0.5,
+      "community": 0,
+      "people": 0,
+      "service": 0,
+      "process": 0.5,
+      "method": -0.5,
+      "change": 0,
+      "modules": -0.5,
+      "origin": -1,
+      "funnel": -0.5,
+      "deviation": -0.5,
+      "nature": -0.5,
+      "single": -0.5,
+      "rhythm": -0.5,
+      "inward": -0.5,
+      "ranking": -0.5,
+      "vessel": -2,
+      "household": -2,
+      "links": 0,
+      "tone-reflective": -0.5,
+      "tone-warm": 0.5,
+      "tone-dramatic": -0.5,
+      "tone-instructional": -0.5,
+      "tone-rigorous": -1,
+      "quotes": 0,
+      "no-images": 1,
+      "concentration": -0.5,
+      "shares": -1,
+      "swell": -2,
+      "bookcraft": -1.5,
+      "joinery": -1.5,
+      "storytelling": -1,
+      "imprint": -1,
+      "converge": -2,
+      "approach": -1.5,
+      "one-tile-short": 6
+    }
+  }
+}

@@ -206,6 +206,12 @@ $PY "$CK" render "$DECK/charts/03_sales.json" --style "$DECK/style.json" \
 - `butterflies` 比大小用画材 `butterflycases`（2–7 只标本盒，多高数就多大），数个数用 `butterflycount`（有颜色的算数，淡影子不算），走到哪一步用 `butterflygrow`（2–6 步，从卵到蝴蝶）；其余用普通图表，平涂。
 - `rocket` 比大小用画材 `rocketlaunch`（2–7 枚火箭，飞多高数就多大），数个数用 `rocketcount`（点着火的算数，淡的不算），走到哪一步用 `rocketvoyage`（2–6 步，火箭停在第几颗星）；其余用普通图表，平涂。
 - `disco` 比大小用画材 `discocolumns`（2–7 根灯柱，爬多高数就多大），数个数用 `discocount`（亮着的算数，暗着的不算），走到哪一步用 `discolamps`（2–6 步，灯亮到第几盏）；其余用普通图表，平涂。
+- `zengarden` 比大小用画材 `zenstones`（2–7 块立石，多高数就多大），数个数用 `zenpebbles`（圈里有石头的算数，空的不算），走到哪一步用 `zenpath`（2–6 步，红石头是现在这步）；其余用普通图表，平涂。
+- `radarscope` 比大小用画材 `radarheights`（2–7 个亮点，升多高数就多大），数个数用 `radarcount`（亮着的算数，灭着的不算），走到哪一步用 `radarsweep`（2–6 步，扫描线扫到第几块屏）；其余用普通图表，平涂。
+- `blackboard` 比大小用画材 `chalkbars`（2–7 根涂满的柱子，多高数就多大），数个数用 `chalkstars`（涂满的星算数，空心的不算），走到哪一步用 `chalkhouse`（2–6 步，一步添几笔，新添的是黄的）；其余用普通图表，平涂。
+- `stickies` 比大小用画材 `notepiles`（2–7 摞便签，贴多高数就多大），数个数用 `notecount`（写了字的算数，空白的不算），走到哪一步用 `notelanes`（2–6 步，便签挪到第几栏）；其余用普通图表，平涂。
+- `fossil` 比大小用画材 `bonelength`（2–7 根立着的骨头，多长数就多大），数个数用 `shellcount`（完整的化石算数，凹印不算），走到哪一步用 `bonerebuilt`（2–6 步，骨架拼到哪儿，新拼的是金的）；其余用普通图表，平涂。
+- `mahjong` 比大小用画材 `tilewalls`（2–7 摞牌，摞多高数就多大），数个数用 `tilecount`（翻开的算数，扣着的不算），走到哪一步用 `tileturns`（2–6 步，翻到第几张）；其余用普通图表，平涂。
 - `riso-duotone` 每图最多 6 项，重点项印成蓝与珊瑚叠出的深色，其余项印珊瑚网点。
 - `swiss-data` 每张数据页左下角要写来源和口径。
 
