@@ -576,6 +576,9 @@
             "approach": {
               "type": "number"
             },
+            "leave-it-empty": {
+              "type": "number"
+            },
             "party-night": {
               "type": "number"
             },

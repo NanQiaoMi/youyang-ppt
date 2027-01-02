@@ -162,6 +162,7 @@ FLAGSHIP_NAMES = (
     "butterflies",
     "rocket",
     "disco",
+    "zengarden",
 )
 
 LEGACY_NAMES = (
@@ -2082,6 +2083,20 @@ EXPECTED_FLAGSHIP = {
         "motion": "claude",
         "dna_doc": "references/styles/disco.md",
     },
+    "zengarden": {
+        "visual_style": "vintage-poster",
+        "mode": "narrative",
+        "bg": "#EAE2D2",
+        "text": "#2B2A28",
+        "muted": "#57503F",
+        "accent": "#A32B1E",
+        "surface": "#F8F3E8",
+        "border": "#6A5F48",
+        "latin": "Source Serif 4",
+        "cjk": "Noto Serif SC",
+        "motion": "claude",
+        "dna_doc": "references/styles/zengarden.md",
+    },
     "ink-space": {
         "visual_style": "ink-notes",
         "mode": "narrative",
@@ -2872,6 +2887,7 @@ def test_flagship_presets_latin_first_font_stacks_and_edge_fade_defaults():
         "butterflies": False,
         "rocket": False,
         "disco": False,
+        "zengarden": False,
         "longshadow": False,
         "figureground": False,
         "typescale": False,
