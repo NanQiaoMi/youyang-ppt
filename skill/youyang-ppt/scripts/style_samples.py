@@ -12677,8 +12677,8 @@ def _flagship_radarscope_cover(style: dict[str, Any], sample: SampleContent) -> 
     paper = Print()
     page = ra.Trimmed(paper)
     ra.scope(page, 930, 372, 350)
-    for far, turn, size in ((270, 318, 10), (300, 250, 8), (190, 196, 10), (290, 150, 9), (225, 98, 11)):
-        ra.echo(page, *ra.on_scope(930, 372, far, turn), size)
+    for far, turn, glow in ((270, 318, 10), (300, 250, 8), (190, 196, 10), (290, 150, 9), (225, 98, 11)):
+        ra.echo(page, *ra.on_scope(930, 372, far, turn), glow)
     spot = ra.on_scope(930, 372, 110, 36)
     ra.echo(page, *spot, 17, hot=True)
     ra.put(page, ra.lock(*spot, 45), ra.AMBER)
@@ -12880,8 +12880,8 @@ def _flagship_fossil_cover(style: dict[str, Any], sample: SampleContent) -> str:
     paper = Print()
     page = fo.Trimmed(paper)
     fo.put(page, fo.rect(0, 668, 1280, 52), fo.FLOOR)
-    fo.put(page, fo.rect(1150, 520, 7, 150) | fo.rect(760, 400, 7, 270), fo.STEEL)
-    fo.skeleton(page, 560, 190, .82)
+    fo.put(page, fo.rect(1162, 530, 7, 140) | fo.rect(806, 430, 7, 240), fo.STEEL)
+    fo.skeleton(page, 616, 226, .76)
     fo.tidy(paper)
     parts = [
         _group("back-art", (0, 0, 1280, 720), "\n".join(paper.paths()), extra_attrs='data-pptx-role="decoration"'),
