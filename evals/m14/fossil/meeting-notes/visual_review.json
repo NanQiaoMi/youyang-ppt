@@ -1,0 +1,370 @@
+{
+  "schema_version": 1,
+  "deck": "m42-fossil-meeting-notes",
+  "thresholds": {
+    "page_avg_min": 4.0,
+    "dimension_min": 3,
+    "deck_avg_min": 4.2
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "timestamp": "2027-01-02T10:58:30Z",
+      "reviewer": "agent",
+      "notes": "M41 fossil 首轮；作者自评，画的时候按截图和自动检查改过",
+      "input_file": "D:\\2027project\\pptskill\\pptskill\\work\\m42\\fossil\\meeting-notes\\validation\\round1.json",
+      "exemplars_used": {
+        "01_cover": null,
+        "02_drop": null,
+        "03_cause": null,
+        "04_price": null,
+        "05_sync": null,
+        "06_todo": null,
+        "07_close": null
+      },
+      "warnings": [],
+      "slides": {
+        "01_cover": {
+          "archetype": "cover-hero",
+          "scores": {
+            "focal_hierarchy": {
+              "score": 5,
+              "observation": "标题先看到，再看到四根骨头"
+            },
+            "whitespace_breathing": {
+              "score": 5,
+              "observation": "左边留得开"
+            },
+            "grid_alignment": {
+              "score": 5,
+              "observation": "四根高低错开"
+            },
+            "typography_craft": {
+              "score": 5,
+              "observation": "92px 两行，说明 28px"
+            },
+            "color_restraint": {
+              "score": 5,
+              "observation": "只有最右一根是金的"
+            },
+            "image_integration": {
+              "score": 5,
+              "observation": "四根正好四件事"
+            },
+            "style_consistency": {
+              "score": 5,
+              "observation": "与范例同一种骨头"
+            },
+            "distance_legibility": {
+              "score": 5,
+              "observation": "标题远处清楚"
+            }
+          },
+          "overall_note": "均分 5.00。优势：标题先看到，再看到四根骨头；短板：标题先看到，再看到四根骨头。",
+          "rework": [],
+          "intent": {
+            "met": true,
+            "observation": "标题先看到，再看到四根骨头"
+          },
+          "page_avg": 5.0,
+          "min_score": 5,
+          "passed": true,
+          "fail_reasons": []
+        },
+        "02_drop": {
+          "archetype": "big-kpi",
+          "scores": {
+            "focal_hierarchy": {
+              "score": 5,
+              "observation": "9% 最大，凹下去的那枚接着看到"
+            },
+            "whitespace_breathing": {
+              "score": 5,
+              "observation": "左右各一半"
+            },
+            "grid_alignment": {
+              "score": 5,
+              "observation": "四个一排对齐"
+            },
+            "typography_craft": {
+              "score": 5,
+              "observation": "196 级大数、52、28px"
+            },
+            "color_restraint": {
+              "score": 5,
+              "observation": "完整的米白，凹印深红"
+            },
+            "image_integration": {
+              "score": 4,
+              "observation": "化石和日活没什么关系，要读注脚"
+            },
+            "style_consistency": {
+              "score": 5,
+              "observation": "同一种化石"
+            },
+            "distance_legibility": {
+              "score": 5,
+              "observation": "数字清楚"
+            }
+          },
+          "overall_note": "均分 4.88。优势：9% 最大，凹下去的那枚接着看到；短板：化石和日活没什么关系，要读注脚。",
+          "rework": [],
+          "intent": {
+            "met": true,
+            "observation": "9% 最大，凹下去的那枚接着看到"
+          },
+          "page_avg": 4.88,
+          "min_score": 4,
+          "passed": true,
+          "fail_reasons": []
+        },
+        "03_cause": {
+          "archetype": "before-after",
+          "scores": {
+            "focal_hierarchy": {
+              "score": 5,
+              "observation": "5,400 最大，短的金骨头接着看到"
+            },
+            "whitespace_breathing": {
+              "score": 5,
+              "observation": "左右各一块"
+            },
+            "grid_alignment": {
+              "score": 5,
+              "observation": "名字对着各自那根"
+            },
+            "typography_craft": {
+              "score": 5,
+              "observation": "三段字号相同，层次靠空行"
+            },
+            "color_restraint": {
+              "score": 5,
+              "observation": "现在是金，以前是米白"
+            },
+            "image_integration": {
+              "score": 5,
+              "observation": "骨头多长就是多少人"
+            },
+            "style_consistency": {
+              "score": 5,
+              "observation": "与别页同一种"
+            },
+            "distance_legibility": {
+              "score": 5,
+              "observation": "数字清楚"
+            }
+          },
+          "overall_note": "均分 5.00。优势：5,400 最大，短的金骨头接着看到；短板：5,400 最大，短的金骨头接着看到。",
+          "rework": [],
+          "intent": {
+            "met": true,
+            "observation": "5,400 最大，短的金骨头接着看到"
+          },
+          "page_avg": 5.0,
+          "min_score": 5,
+          "passed": true,
+          "fail_reasons": []
+        },
+        "04_price": {
+          "archetype": "two-column-compare",
+          "scores": {
+            "focal_hierarchy": {
+              "score": 5,
+              "observation": "第四枚金化石最显眼"
+            },
+            "whitespace_breathing": {
+              "score": 5,
+              "observation": "上面写字，下面一排"
+            },
+            "grid_alignment": {
+              "score": 4,
+              "observation": "上面两栏文字和下面四枚不对齐"
+            },
+            "typography_craft": {
+              "score": 5,
+              "observation": "屏数 24px，比说明小一号"
+            },
+            "color_restraint": {
+              "score": 5,
+              "observation": "前三枚凹印，只有第四枚金"
+            },
+            "image_integration": {
+              "score": 5,
+              "observation": "挖到才有，看得懂"
+            },
+            "style_consistency": {
+              "score": 5,
+              "observation": "与别页一致"
+            },
+            "distance_legibility": {
+              "score": 5,
+              "observation": "标题远处看得清"
+            }
+          },
+          "overall_note": "均分 4.88。优势：第四枚金化石最显眼；短板：上面两栏文字和下面四枚不对齐。",
+          "rework": [],
+          "intent": {
+            "met": true,
+            "observation": "第四枚金化石最显眼"
+          },
+          "page_avg": 4.88,
+          "min_score": 4,
+          "passed": true,
+          "fail_reasons": []
+        },
+        "05_sync": {
+          "archetype": "big-kpi",
+          "scores": {
+            "focal_hierarchy": {
+              "score": 4,
+              "observation": "一大片化石先看到，46 稍后"
+            },
+            "whitespace_breathing": {
+              "score": 5,
+              "observation": "右边一块，左边留得开"
+            },
+            "grid_alignment": {
+              "score": 5,
+              "observation": "七个一排，最后一排四个"
+            },
+            "typography_craft": {
+              "score": 5,
+              "observation": "216、52、28px"
+            },
+            "color_restraint": {
+              "score": 5,
+              "observation": "前十枚凹印，其余米白"
+            },
+            "image_integration": {
+              "score": 4,
+              "observation": "化石和投诉的关系要靠注脚"
+            },
+            "style_consistency": {
+              "score": 5,
+              "observation": "与别页一致"
+            },
+            "distance_legibility": {
+              "score": 5,
+              "observation": "远处清楚"
+            }
+          },
+          "overall_note": "均分 4.75。优势：右边一块，左边留得开；短板：一大片化石先看到，46 稍后。",
+          "rework": [],
+          "intent": {
+            "met": true,
+            "observation": "一大片化石先看到，46 稍后"
+          },
+          "page_avg": 4.75,
+          "min_score": 4,
+          "passed": true,
+          "fail_reasons": []
+        },
+        "06_todo": {
+          "archetype": "feature-grid",
+          "scores": {
+            "focal_hierarchy": {
+              "score": 4,
+              "observation": "四组多少不同，没有特别突出的"
+            },
+            "whitespace_breathing": {
+              "score": 5,
+              "observation": "少的旁边留得开"
+            },
+            "grid_alignment": {
+              "score": 5,
+              "observation": "四列各对着自己那组"
+            },
+            "typography_craft": {
+              "score": 5,
+              "observation": "56、36、28px"
+            },
+            "color_restraint": {
+              "score": 5,
+              "observation": "金的给周五前的两人"
+            },
+            "image_integration": {
+              "score": 4,
+              "observation": "几枚是几天，要读注脚"
+            },
+            "style_consistency": {
+              "score": 5,
+              "observation": "与范例一致"
+            },
+            "distance_legibility": {
+              "score": 5,
+              "observation": "人名清楚"
+            }
+          },
+          "overall_note": "均分 4.75。优势：少的旁边留得开；短板：四组多少不同，没有特别突出的。",
+          "rework": [],
+          "intent": {
+            "met": true,
+            "observation": "四组多少不同，没有特别突出的"
+          },
+          "page_avg": 4.75,
+          "min_score": 4,
+          "passed": true,
+          "fail_reasons": []
+        },
+        "07_close": {
+          "archetype": "closing-cta",
+          "scores": {
+            "focal_hierarchy": {
+              "score": 5,
+              "observation": "骨架和标题同时看到"
+            },
+            "whitespace_breathing": {
+              "score": 5,
+              "observation": "右下留得开"
+            },
+            "grid_alignment": {
+              "score": 5,
+              "observation": "骨架居左，站在地台上"
+            },
+            "typography_craft": {
+              "score": 5,
+              "observation": "92px 两行，说明 28px"
+            },
+            "color_restraint": {
+              "score": 5,
+              "observation": "金给头骨和后半句"
+            },
+            "image_integration": {
+              "score": 4,
+              "observation": "四件事没有对应到四块骨头"
+            },
+            "style_consistency": {
+              "score": 5,
+              "observation": "与封面范例同一副骨架"
+            },
+            "distance_legibility": {
+              "score": 5,
+              "observation": "远处清楚"
+            }
+          },
+          "overall_note": "均分 4.88。优势：骨架和标题同时看到；短板：四件事没有对应到四块骨头。",
+          "rework": [],
+          "intent": {
+            "met": true,
+            "observation": "骨架和标题同时看到"
+          },
+          "page_avg": 4.88,
+          "min_score": 4,
+          "passed": true,
+          "fail_reasons": []
+        }
+      },
+      "summary": {
+        "status": "PASS",
+        "passed": true,
+        "slide_count": 7,
+        "passing_slides": 7,
+        "failing_slides": 0,
+        "deck_avg": 4.88,
+        "min_dimension_score": 4,
+        "reasons": [],
+        "failing_by_layer": {}
+      }
+    }
+  ]
+}

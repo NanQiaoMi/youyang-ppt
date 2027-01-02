@@ -576,6 +576,9 @@
             "approach": {
               "type": "number"
             },
+            "piece-it-back": {
+              "type": "number"
+            },
             "one-note-each": {
               "type": "number"
             },

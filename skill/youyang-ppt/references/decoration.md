@@ -125,7 +125,7 @@ $PY "$SKILL_DIR/scripts/asset_kit.py" place "$DECK" --recipe 02=hero-object  # �
 
 主角物件可以动：`motion_plan.py suggest --write` 会给它加上 `visual` 角色（淡入，再很慢地推近）；相邻页用 `carry` 复用同一素材时，会配成 Morph。柔光是单独的 `<组 id>-glow`，始终静止。
 
-抠图素材的接触阴影不提供：145 套旗舰风格都不允许。`paperlight` 的纸影是另一回事：它由 `paper_shapes.shadow_defs()` 写进 `<defs>`，只加在整张纸和剪出来的小物件上，不加在图片和文字上。
+抠图素材的接触阴影不提供：146 套旗舰风格都不允许。`paperlight` 的纸影是另一回事：它由 `paper_shapes.shadow_defs()` 写进 `<defs>`，只加在整张纸和剪出来的小物件上，不加在图片和文字上。
 
 ### 5.3 脚本写出的 SVG
 

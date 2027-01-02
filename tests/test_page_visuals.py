@@ -55,7 +55,7 @@ def _limits(style: str) -> dict:
 
 def test_exemplars_trip_no_spacing_or_repeat_rule() -> None:
     files = sorted(EXEMPLARS.glob("*/*.svg"))
-    assert len(files) == 1184
+    assert len(files) == 1192
     signatures: dict[str, list] = {}
     for path in files:
         root, config = ET.parse(path).getroot(), _limits(path.parent.name)

@@ -229,6 +229,7 @@ RULES: tuple[Rule, ...] = (
     Rule("close-first", "题材：扫描一圈 / 先看见", _topic_has("雷达", "扫描一圈", "扫一圈", "先看见", "早看见", "先转舵", "转舵", "离得最近", "早发现", "盯一圈", "radar", "on the radar", "early warning", "coming our way")),
     Rule("draw-to-teach", "题材：讲课 / 边画边讲", _topic_has("黑板", "粉笔", "板书", "第一课", "新人培训", "上一课", "讲课", "课堂", "教案", "公开课", "画一遍", "chalkboard", "chalk", "lesson one", "onboarding class")),
     Rule("one-note-each", "题材：共创会 / 收集意见", _topic_has("便利贴", "便签", "共创会", "意见墙", "意见收集", "收集意见", "需求整理", "一人一张", "每人写一条", "贴出来", "sticky notes", "workshop wall", "what everyone wrote")),
+    Rule("piece-it-back", "题材：拼回原样 / 翻旧账", _topic_has("恐龙", "化石", "骨架", "拼回来", "拼回原样", "旧账", "挖出来", "三年前那件事", "dinosaur", "fossils", "skeleton", "piece it back together", "what really happened")),
     Rule("approach", "题材：参观路线与动线 / 园林与景观 / 展陈导览 / 入口与访客", _topic_has("园林", "园子", "花园", "公园", "庭院", "造园", "景观", "参观路线", "参观动线", "游览", "游客", "访客", "导览", "动线", "展陈", "布展", "策展", "新展", "迎宾", "入口改造", "入口", "gardens", "garden tour", "courtyard", "visitor route", "wayfinding", "exhibition design", "entrance")),
     Rule("inward", "题材：阅读 / 绘本 / 夜晚与灯 / 民宿露营", _topic_has("阅读推广", "夜读", "读书会", "图书馆", "图书室", "书店", "绘本", "童话", "睡前", "夜晚", "夜间", "深夜", "一盏灯", "留灯", "民宿", "露营", "年度回顾", "层层深入", "library", "bookshop", "picture book", "bedtime", "paper lantern", "camping", "guesthouse", "year in review")),
     Rule("history", "题材：人物 / 历史 / 行业故事", lambda f: _tells_history(f) or _topic_has("人物", "历史", "口述", "往事", "纪念", "周年", "传记", "老一辈", "老工人", "守灯", "渔民", "矿工", "biography", "anniversary")(f)),

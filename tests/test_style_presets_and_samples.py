@@ -166,6 +166,7 @@ FLAGSHIP_NAMES = (
     "radarscope",
     "blackboard",
     "stickies",
+    "fossil",
 )
 
 LEGACY_NAMES = (
@@ -2142,6 +2143,20 @@ EXPECTED_FLAGSHIP = {
         "motion": "claude",
         "dna_doc": "references/styles/stickies.md",
     },
+    "fossil": {
+        "visual_style": "vintage-poster",
+        "mode": "narrative",
+        "bg": "#7A2C22",
+        "text": "#FFF4DD",
+        "muted": "#F0CDB4",
+        "accent": "#FFC24A",
+        "surface": "#8F3B2F",
+        "border": "#E5B99B",
+        "latin": "Source Serif 4",
+        "cjk": "Noto Serif SC",
+        "motion": "claude",
+        "dna_doc": "references/styles/fossil.md",
+    },
     "ink-space": {
         "visual_style": "ink-notes",
         "mode": "narrative",
@@ -2936,6 +2951,7 @@ def test_flagship_presets_latin_first_font_stacks_and_edge_fade_defaults():
         "radarscope": False,
         "blackboard": False,
         "stickies": False,
+        "fossil": False,
         "longshadow": False,
         "figureground": False,
         "typescale": False,
