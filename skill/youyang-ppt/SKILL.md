@@ -1,6 +1,6 @@
 ---
 name: youyang-ppt
-description: 把文档、笔记、网页链接或一个主题，做成设计师级、可直接交付的原生 .pptx 演示文稿。当用户要求做 PPT、幻灯片、路演、汇报、提案、培训材料，或把现有内容整理成演示时使用；内置 142 套旗舰风格 DNA、开源 OFL 字体渲染与嵌入、4 道人工审核关、Apple/Material/Claude 三套动态语言与 8 维视觉评审闭环，由只读的 ppt-master 引擎负责导出。
+description: 把文档、笔记、网页链接或一个主题，做成设计师级、可直接交付的原生 .pptx 演示文稿。当用户要求做 PPT、幻灯片、路演、汇报、提案、培训材料，或把现有内容整理成演示时使用；内置 143 套旗舰风格 DNA、开源 OFL 字体渲染与嵌入、4 道人工审核关、Apple/Material/Claude 三套动态语言与 8 维视觉评审闭环，由只读的 ppt-master 引擎负责导出。
 ---
 
 # 有样
@@ -44,7 +44,7 @@ description: 把文档、笔记、网页链接或一个主题，做成设计师�
 ├── content_map.json                   # 阶段 ②b 内容地图（语义单元/形状/权重/情绪/数字/must_keep）
 ├── content_map.md                     # 内容地图摘要（随 G1 给用户看）
 ├── outline.md                         # 经 G1 确认的内容大纲
-├── style.json                         # 经 G2 确认的风格（默认旗舰 142 套之一）
+├── style.json                         # 经 G2 确认的风格（默认旗舰 143 套之一）
 ├── storyboard.json                    # 每页版式/层级/密度/配图/动画角色/Morph
 ├── authoring-prompt.md                # 画页权威规范（含风格 DNA + 范例 SVG + 字体栈 + 反模板清单）
 ├── images/                            # 可选：生图与透明抠图产物
@@ -126,7 +126,7 @@ $PY "$SKILL_DIR/scripts/engine.py" check-env
 | ② | 访谈 | `references/interview.md` + `validate.py brief` | `brief.json` | — |
 | ②b | 内容解析 | `content_analyze.py prepass` → 复核 → `validate` | `content_map.json`、`content_map.md` | — |
 | ③ | 大纲 | `references/narrative-patterns.md` + `references/archetypes.md` | `outline.md` | **⛔ G1** |
-| ④ | 风格选择 + 范例预读 | `style_samples.py`（默认旗舰 142 套选 3，每套 3 张样稿）→ **G2 定稿后立刻打开 `references/exemplars/<chosen>/*.png`** | `style_samples/index.html`、`style.json` | **⛔ G2** |
+| ④ | 风格选择 + 范例预读 | `style_samples.py`（默认旗舰 143 套选 3，每套 3 张样稿）→ **G2 定稿后立刻打开 `references/exemplars/<chosen>/*.png`** | `style_samples/index.html`、`style.json` | **⛔ G2** |
 | ⑤ | 分镜与画页规范 | `references/styles/<id>.md` + `archetypes.md` + `typography.md` + `motion/README.md` + `engine.py authoring-brief` | `storyboard.json`、`authoring-prompt.md` | — |
 | ⑤b | 配图与透明素材（默认执行，`brief.imagery=none` 时跳过） | `image_pipeline.py`（`doctor`/`suggest`/`generate`/`select`/`fallback`） | `images/<id>.jpg`（photo）、`images/<id>.png`（cutout） | 2 候选择优 |
 | ⑥ | 范例校准 + 画页 | 复核匹配范例 PNG → 写 `svg_output/*.svg` → 每 2–4 页 `check-pages` → `finalize` / `sync-notes` | `svg_output/*.svg`、`notes/*.md` | — |
@@ -224,21 +224,21 @@ $PY "$SKILL_DIR/scripts/content_analyze.py" validate "$DECK" --final
 
 ### 阶段 ④：风格选择（⛔ G2）
 
-读 `references/style-presets/README.md`。**G2 默认只从 142 套旗舰风格（`tier: "flagship"`）中选候选**：
+读 `references/style-presets/README.md`。**G2 默认只从 143 套旗舰风格（`tier: "flagship"`）中选候选**：
 
 - 克制正式：`keynote-apple`、`editorial-magazine`、`swiss-data`、`cn-launch-stage`、`clear-manual`；
 - 东方与手艺：`ink-space`、`woodcut`、`papercut`、`qinglv`、`stitch`、`botanic`；
-- 图形与故事：`riso-duotone`、`art-deco`、`bauhaus`、`metro`、`pixel`、`glass`、`comic`、`paperlight`、`guilloche`、`starchart`、`porcelain`、`cutaway`、`nacre`、`surge`、`marble`、`tenon`、`puppet`、`cyanotype`、`caisson`、`garden`、`movement`、`neon`、`bamboo`、`flock`、`still`、`pool`、`alpine`、`cake`、`matchstick`、`terrace`、`fan`、`deepsea`、`bookshelf`、`umbrella`、`chess`、`stamp`、`kite`、`vinyl`、`flapboard`、`tangram`、`harbor`、`lantern`、`flask`、`steamer`、`cabinet`、`piano`、`honeycomb`、`ferris`、`gacha`、`domino`、`billiards`、`lighthouse`、`zipper`、`pencil`、`sushi`、`hourglass`、`archery`、`balloon`、`blocktower`、`dolls`、`knit`、`parking`、`ice`、`toothpaste`、`abacus`、`bowling`、`laundry`、`suitcase`、`eggs`、`elevator`、`jigsaw`、`train`、`bucket`、`keys`、`plug`、`giraffe`、`snowball`、`piggy`、`lights`、`octopus`、`magnet`、`snail`、`chameleon`、`ants`、`owl`、`coffee`、`kangaroo`、`parachute`、`torn`、`opart`、`thermal`、`pointillist`、`scanner`、`receipt`、`lightroom`、`constructivist`、`memphis`、`dotlink`、`maze`、`origami`、`impossible`、`kaleido`、`popups`、`doubleexp`、`clippings`、`exploded`、`blackout`、`clueboard`、`tarot`、`scratch`、`pipes`、`amphora`、`opera`、`treering`、`coaster`、`butterflies`、`rocket`、`disco`、`zengarden`；
+- 图形与故事：`riso-duotone`、`art-deco`、`bauhaus`、`metro`、`pixel`、`glass`、`comic`、`paperlight`、`guilloche`、`starchart`、`porcelain`、`cutaway`、`nacre`、`surge`、`marble`、`tenon`、`puppet`、`cyanotype`、`caisson`、`garden`、`movement`、`neon`、`bamboo`、`flock`、`still`、`pool`、`alpine`、`cake`、`matchstick`、`terrace`、`fan`、`deepsea`、`bookshelf`、`umbrella`、`chess`、`stamp`、`kite`、`vinyl`、`flapboard`、`tangram`、`harbor`、`lantern`、`flask`、`steamer`、`cabinet`、`piano`、`honeycomb`、`ferris`、`gacha`、`domino`、`billiards`、`lighthouse`、`zipper`、`pencil`、`sushi`、`hourglass`、`archery`、`balloon`、`blocktower`、`dolls`、`knit`、`parking`、`ice`、`toothpaste`、`abacus`、`bowling`、`laundry`、`suitcase`、`eggs`、`elevator`、`jigsaw`、`train`、`bucket`、`keys`、`plug`、`giraffe`、`snowball`、`piggy`、`lights`、`octopus`、`magnet`、`snail`、`chameleon`、`ants`、`owl`、`coffee`、`kangaroo`、`parachute`、`torn`、`opart`、`thermal`、`pointillist`、`scanner`、`receipt`、`lightroom`、`constructivist`、`memphis`、`dotlink`、`maze`、`origami`、`impossible`、`kaleido`、`popups`、`doubleexp`、`clippings`、`exploded`、`blackout`、`clueboard`、`tarot`、`scratch`、`pipes`、`amphora`、`opera`、`treering`、`coaster`、`butterflies`、`rocket`、`disco`、`zengarden`、`radarscope`；
 - 海报（字和画长在一起）：`hanzi`、`colossus`、`ribbon`、`linefield`、`typescale`、`figureground`、`longshadow`、`modular`、`strata`、`balance`、`slip`、`taper`。
 
 每套的气质、字体、动效和适合的材料见上面那份 README 的两张表。
 
-运行 `style_samples.py` 生成 3 套差异明显的旗舰样稿（每套 3 张：封面 + 数据/KPI 页 + 图文页；可一次指定全部 142 套）。**默认候选按内容推荐**（M12）：读 `brief.json` 与 `content_map.json`（用途、题材、数据密度、引语占比、语气、交付方式）给 142 套旗舰打分，生成前 3 名，第 1 名在对比板上标「★ 按内容推荐」并写明理由；规则见 `references/style-presets/recommend.md`。向用户展示时先说推荐哪套、为什么，再让用户自己选：
+运行 `style_samples.py` 生成 3 套差异明显的旗舰样稿（每套 3 张：封面 + 数据/KPI 页 + 图文页；可一次指定全部 143 套）。**默认候选按内容推荐**（M12）：读 `brief.json` 与 `content_map.json`（用途、题材、数据密度、引语占比、语气、交付方式）给 143 套旗舰打分，生成前 3 名，第 1 名在对比板上标「★ 按内容推荐」并写明理由；规则见 `references/style-presets/recommend.md`。向用户展示时先说推荐哪套、为什么，再让用户自己选：
 
 ```bash
 $PY "$SKILL_DIR/scripts/style_samples.py" "$DECK" --recommend   # 只看排名与理由（不生成样稿）
 $PY "$SKILL_DIR/scripts/style_samples.py" "$DECK"   # 默认：按内容推荐的前 3 名（无 brief / content_map 时为 keynote-apple, editorial-magazine, swiss-data）
-$PY "$SKILL_DIR/scripts/style_samples.py" "$DECK" --presets keynote-apple,editorial-magazine,swiss-data,cn-launch-stage,ink-space,riso-duotone,woodcut,clear-manual,papercut,art-deco,bauhaus,qinglv,metro,pixel,glass,comic,stitch,botanic,hanzi,colossus,ribbon,linefield,typescale,figureground,longshadow,modular,strata,balance,slip,taper,paperlight,guilloche,starchart,porcelain,cutaway,nacre,surge,marble,tenon,puppet,cyanotype,caisson,garden,movement,neon,bamboo,flock,still,pool,alpine,cake,matchstick,terrace,fan,deepsea,bookshelf,umbrella,chess,stamp,kite,vinyl,flapboard,tangram,harbor,lantern,flask,steamer,cabinet,piano,honeycomb,ferris,gacha,domino,billiards,lighthouse,zipper,pencil,sushi,hourglass,archery,balloon,blocktower,dolls,knit,parking,ice,toothpaste,abacus,bowling,laundry,suitcase,eggs,elevator,jigsaw,train,bucket,keys,plug,giraffe,snowball,piggy,lights,octopus,magnet,snail,chameleon,ants,owl,coffee,kangaroo,parachute,torn,opart,thermal,pointillist,scanner,receipt,lightroom,constructivist,memphis,dotlink,maze,origami,impossible,kaleido,popups,doubleexp,clippings,exploded,blackout,clueboard,tarot,scratch,pipes,amphora,opera,treering,coaster,butterflies,rocket,disco,zengarden   # 全部 142 套
+$PY "$SKILL_DIR/scripts/style_samples.py" "$DECK" --presets keynote-apple,editorial-magazine,swiss-data,cn-launch-stage,ink-space,riso-duotone,woodcut,clear-manual,papercut,art-deco,bauhaus,qinglv,metro,pixel,glass,comic,stitch,botanic,hanzi,colossus,ribbon,linefield,typescale,figureground,longshadow,modular,strata,balance,slip,taper,paperlight,guilloche,starchart,porcelain,cutaway,nacre,surge,marble,tenon,puppet,cyanotype,caisson,garden,movement,neon,bamboo,flock,still,pool,alpine,cake,matchstick,terrace,fan,deepsea,bookshelf,umbrella,chess,stamp,kite,vinyl,flapboard,tangram,harbor,lantern,flask,steamer,cabinet,piano,honeycomb,ferris,gacha,domino,billiards,lighthouse,zipper,pencil,sushi,hourglass,archery,balloon,blocktower,dolls,knit,parking,ice,toothpaste,abacus,bowling,laundry,suitcase,eggs,elevator,jigsaw,train,bucket,keys,plug,giraffe,snowball,piggy,lights,octopus,magnet,snail,chameleon,ants,owl,coffee,kangaroo,parachute,torn,opart,thermal,pointillist,scanner,receipt,lightroom,constructivist,memphis,dotlink,maze,origami,impossible,kaleido,popups,doubleexp,clippings,exploded,blackout,clueboard,tarot,scratch,pipes,amphora,opera,treering,coaster,butterflies,rocket,disco,zengarden,radarscope   # 全部 143 套
 ```
 
 在浏览器打开 `<deck>/style_samples/index.html` 让用户并排对比。用户选定后落盘并校验（仅传 `--select <chosen>`，**不会**覆盖已生成的 3 套并排对比 `style_samples/index.html`）：
@@ -522,7 +522,7 @@ $PY "$SKILL_DIR/scripts/engine.py" g4-verify "$DECK" --md "$DECK/validation/visu
 | ② 访谈 | `references/interview.md` | 按场景提问，生成 `brief.json` |
 | ②④⑥ 用户有品牌 | `references/brand.md` | 从旧 PPT 提取、确认、套用、放标志和检查 |
 | ③ 大纲 | `references/narrative-patterns.md` + `references/archetypes.md` | 选叙事结构、页面节奏与 20 个精确 `archetype` ID |
-| ④ 风格 | `references/style-presets/README.md` | 142 套旗舰风格索引与 G2 选型 |
+| ④ 风格 | `references/style-presets/README.md` | 143 套旗舰风格索引与 G2 选型 |
 | ④ G2 选定后（分镜/生图前） | `references/styles/<chosen>.md` + **`references/exemplars/<chosen>/*.{png,md}`** | **所选风格 DNA + 先看范例 PNG 校准图文槽位、出血与报眉** |
 | ⑤ 分镜 | `references/archetypes.md` + `references/typography.md` + `references/design-rules.md` + `references/motion/README.md` | 20 原型 ID/Morph、中文排版细则、量化纪律、三套动态语言角色 |
 | ⑤ 写 JSON | `schemas/storyboard.schema.json`（按需） | 精确字段与枚举（含 `safe_zone` 与 `edge_fade`） |

@@ -576,6 +576,9 @@
             "approach": {
               "type": "number"
             },
+            "close-first": {
+              "type": "number"
+            },
             "leave-it-empty": {
               "type": "number"
             },

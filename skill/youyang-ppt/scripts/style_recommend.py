@@ -226,6 +226,7 @@ RULES: tuple[Rule, ...] = (
     Rule("lift-off", "题材：发射上线 / 轻装冲刺", _topic_has("火箭", "发射", "升空", "点火", "甩掉包袱", "冲刺上线", "试飞", "甩掉两级", "lift-off", "liftoff", "countdown", "launch day", "drop the weight")),
     Rule("party-night", "题材：年会 / 颁奖 / 庆祝", _topic_has("迪斯科", "镜面球", "年会舞会", "庆功", "联欢", "答谢会", "表彰大会", "舞会", "嗨起来", "都在发光", "party", "awards night", "celebration", "mirror ball", "dance floor")),
     Rule("leave-it-empty", "题材：只留几件 / 空出地方", _topic_has("枯山水", "石头", "只做三件事", "只留三件", "少放一块", "刚刚好", "减法", "空出来", "别再添", "搬走九件", "zen garden", "only three things", "leave it out", "less is enough")),
+    Rule("close-first", "题材：扫描一圈 / 先看见", _topic_has("雷达", "扫描一圈", "扫一圈", "先看见", "早看见", "先转舵", "转舵", "离得最近", "早发现", "盯一圈", "radar", "on the radar", "early warning", "coming our way")),
     Rule("approach", "题材：参观路线与动线 / 园林与景观 / 展陈导览 / 入口与访客", _topic_has("园林", "园子", "花园", "公园", "庭院", "造园", "景观", "参观路线", "参观动线", "游览", "游客", "访客", "导览", "动线", "展陈", "布展", "策展", "新展", "迎宾", "入口改造", "入口", "gardens", "garden tour", "courtyard", "visitor route", "wayfinding", "exhibition design", "entrance")),
     Rule("inward", "题材：阅读 / 绘本 / 夜晚与灯 / 民宿露营", _topic_has("阅读推广", "夜读", "读书会", "图书馆", "图书室", "书店", "绘本", "童话", "睡前", "夜晚", "夜间", "深夜", "一盏灯", "留灯", "民宿", "露营", "年度回顾", "层层深入", "library", "bookshop", "picture book", "bedtime", "paper lantern", "camping", "guesthouse", "year in review")),
     Rule("history", "题材：人物 / 历史 / 行业故事", lambda f: _tells_history(f) or _topic_has("人物", "历史", "口述", "往事", "纪念", "周年", "传记", "老一辈", "老工人", "守灯", "渔民", "矿工", "biography", "anniversary")(f)),
