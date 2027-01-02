@@ -576,6 +576,9 @@
             "approach": {
               "type": "number"
             },
+            "draw-to-teach": {
+              "type": "number"
+            },
             "close-first": {
               "type": "number"
             },

@@ -65,7 +65,7 @@ export DECK="$PWD/work/flowos-launch"
 | ① | 解析输入 | `$PY "$SKILL_DIR/scripts/engine.py" ingest "$DECK" ./input.md --no-images --json` | `sources/*.md` |
 | ② | 访谈 | 写 `brief.json` 后运行 `$PY "$SKILL_DIR/scripts/validate.py" brief "$DECK/brief.json"` | `brief.json` |
 | ③ / **G1** | 大纲与内容确认 | 写 `outline.md`；逐页审内容，用户确认后才可继续 | `outline.md` |
-| ④ / **G2** | 旗舰风格选择 | `$PY "$SKILL_DIR/scripts/style_samples.py" "$DECK"`（默认从 143 套旗舰选 3 套，每套 3 张样稿）<br>`$PY "$SKILL_DIR/scripts/style_samples.py" "$DECK" --presets editorial-magazine --select editorial-magazine` | `style_samples/index.html`、`style.json` |
+| ④ / **G2** | 旗舰风格选择 | `$PY "$SKILL_DIR/scripts/style_samples.py" "$DECK"`（默认从 144 套旗舰选 3 套，每套 3 张样稿）<br>`$PY "$SKILL_DIR/scripts/style_samples.py" "$DECK" --presets editorial-magazine --select editorial-magazine` | `style_samples/index.html`、`style.json` |
 | ⑤ | 分镜与画页规范 | `$PY "$SKILL_DIR/scripts/validate.py" storyboard "$DECK/storyboard.json"`<br>`$PY "$SKILL_DIR/scripts/engine.py" calibrate "$DECK"`<br>`$PY "$SKILL_DIR/scripts/engine.py" authoring-brief "$DECK"` | `storyboard.json`、`validation/typography_calibration.txt`、`authoring-prompt.md`（含风格 DNA + 范例 SVG + 字体栈 + 反模板清单） |
 | ⑥ | 画页与技术质检 | 先打开匹配范例 PNG → 写 SVG → `$PY "$SKILL_DIR/scripts/engine.py" verify-alignment "$DECK" --json`<br>`$PY "$SKILL_DIR/scripts/engine.py" quality-check "$DECK" --stage final`<br>`$PY "$SKILL_DIR/scripts/engine.py" sync-notes "$DECK"` | `svg_output/*.svg`、`notes/*.md`、`validation/svg_quality_report.json` |
 | ⑥b / **G3** | 动画编译与预演 | `$PY "$SKILL_DIR/scripts/motion_compile.py" "$DECK" --brief "$DECK/brief.json" --style "$DECK/style.json" --json`<br>`$PY "$SKILL_DIR/scripts/engine.py" validate-animations "$DECK"`<br>`$PY "$SKILL_DIR/scripts/preview_motion.py" "$DECK"` | `animations.json`、`preview/index.html` |
@@ -75,7 +75,7 @@ export DECK="$PWD/work/flowos-launch"
 ### 四道门
 
 - **G1 内容**：页数、顺序、每页一句话、删改合并；用户确认后才写最终视觉参数。
-- **G2 风格**：默认从 143 套旗舰风格中选 3 套并排对比（每套 封面 + 数据/KPI + 图文 3 张样稿）；确认后才定稿 `style.json`。
+- **G2 风格**：默认从 144 套旗舰风格中选 3 套并排对比（每套 封面 + 数据/KPI + 图文 3 张样稿）；确认后才定稿 `style.json`。
 - **G3 页面与动画**：看真实 SVG、时间轴、Morph 补间；动画太花/太慢时改
   `storyboard.json` 或动态语言参数，不手改 `animations.json`。
 - **看稿**：`engine.py review <deck>` 把样稿、选稿、动画和检查结果放进一个本地网页，意见一键复制成修改清单，不联网、不上传。
@@ -85,9 +85,9 @@ export DECK="$PWD/work/flowos-launch"
 
 ## 旗舰风格、开源字体与视觉评审闭环（M9）
 
-### 143 套旗舰风格 DNA（`tier: "flagship"`）
+### 144 套旗舰风格 DNA（`tier: "flagship"`）
 
-G2 默认从以下 143 套具备完整设计立场（1280×720 网格、5 角色字阶、5 条构图母题、明确禁用清单与图像方向）的旗舰风格中选择（原有 8 套预设保留为 `tier: "legacy"` 兼容）：
+G2 默认从以下 144 套具备完整设计立场（1280×720 网格、5 角色字阶、5 条构图母题、明确禁用清单与图像方向）的旗舰风格中选择（原有 8 套预设保留为 `tier: "legacy"` 兼容）：
 
 | ID | 名称 | 核心设计 DNA | 开源字体配对（OFL-1.1） | 动态语言 |
 |---|---|---|---|---|
@@ -233,6 +233,7 @@ G2 默认从以下 143 套具备完整设计立场（1280×720 网格、5 角色
 | `disco` | 迪斯科球 | 一束光打在镜面球上，每块小镜子都亮 | Inter + 思源黑体 900，说明思源黑体 700 | `claude` |
 | `zengarden` | 枯山水 | 一地耙好的沙，只放几块石头，空着的也是安排好的 | Source Serif 4 + 思源宋体 900，说明思源宋体 700 | `claude` |
 | `radarscope` | 雷达 | 绿光在圆屏上扫一圈，离得最近的那个亮成橙色 | Inter + 思源黑体 900，说明思源黑体 700 | `claude` |
+| `blackboard` | 黑板 | 粉笔在黑板上画一遍，边画边就讲明白了 | Source Serif 4 + 思源宋体 900，说明思源宋体 700 | `claude` |
 | `riso-duotone` | 孔版双色 | 米色纸上蓝、珊瑚两种油墨，叠印出的深色就是重点；网点、大块几何形 | `Smiley Sans`（得意黑）+ `Inter` / `Noto Sans SC` | `material` |
 
 `engine.py authoring-brief` 会自动把所选风格的完整 DNA 文档、角色精确单引号 `font-family` 栈、对应 `archetype` 范例页（`references/exemplars/<style_id>/<archetype>.{svg,png,md}`）以及反模板清单注入 `authoring-prompt.md`。
@@ -281,8 +282,8 @@ youyang-ppt/
 │   │   ├── qa-checklist.md
 │   │   ├── visual-review.md             # 8 维锚点与反打分膨胀规则
 │   │   ├── motion/{apple,material,claude}.json
-│   │   ├── styles/*.md                  # 143 套旗舰风格 DNA 文档
-│   │   ├── style-presets/*.json         # 143 套旗舰 + 8 套 legacy 预设
+│   │   ├── styles/*.md                  # 144 套旗舰风格 DNA 文档
+│   │   ├── style-presets/*.json         # 144 套旗舰 + 8 套 legacy 预设
 │   │   └── exemplars/<style>/<arch>.*   # 旗舰风格参考范例库（SVG/PNG/MD）
 │   └── ...
 ├── scripts/

@@ -1149,7 +1149,7 @@ anchor → breathing → breathing → dense → breathing → anchor
 
 - 构图会替换该原型上文的默认蓝图；模块 id 不变。
 - 出血只给图片和色块，文字始终留在边距内。铺到两条以上页边的色块算第二层底色，不计入 65% 的内容覆盖率。
-- 居中构图只在 `keynote-apple`、`cn-launch-stage` 和 `art-deco` 推荐，另外一百四十套风格不居中（`ink-space` 标题竖排在右）。
+- 居中构图只在 `keynote-apple`、`cn-launch-stage` 和 `art-deco` 推荐，另外一百四十一套风格不居中（`ink-space` 标题竖排在右）。
 
 ---
 

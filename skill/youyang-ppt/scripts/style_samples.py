@@ -12728,6 +12728,79 @@ def _flagship_radarscope_media(style: dict[str, Any], sample: SampleContent) -> 
     return _svg_document(style, sample, "content", "\n".join(parts))
 
 
+def _flagship_blackboard_cover(style: dict[str, Any], sample: SampleContent) -> str:
+    import blackboard_shapes as bb  # noqa: PLC0415 - only this style draws with it
+    from cyanotype_shapes import Print  # noqa: PLC0415
+
+    for size, rows in ((100, 2), (84, 2), (62, 3), (50, 4), (40, 6), (32, 8)):
+        title = _wrap_text(sample.title, 440, size, max_lines=9)
+        if len(title) <= rows and "…" not in "".join(title) and (len(title) == 1 or len(title[-1]) > 1):
+            break
+    else:
+        title = _wrap_text(sample.title, 440, size, max_lines=rows)
+    step, subtitle = size * 1.18, _wrap_text(sample.subtitle, 440, 28, max_lines=2)
+    first = 50 + size * 0.86
+    below = first + step * (len(title) - 1) + size * 0.34 + 42
+    paper = Print()
+    page = bb.Trimmed(paper)
+    bb.board(page)
+    for i in range(14):
+        u = .05 + i * .063
+        bb.chalk(page, [(560 + t * 560, 470 - 1320 * t * (1 - t) - t * 190) for t in (u, u + .016, u + .032)], bb.YELLOW, 9, seed=i, smooth=True)
+    bb.chalk(page, [(470, 640), (1210, 640)], bb.WHITE, 7, seed=31)
+    bb.figure(page, 524, 636, .98, reach=((60, -206), (44, -188)))
+    bb.chalk(page, bb.arc(588, 398, 24, 0, 360), bb.PINK, 8, seed=11)
+    bb.chalk(page, [(1168, 640), (1168, 250)], bb.WHITE, 10, seed=14)
+    bb.chalk(page, [(1150, 140), (1150, 300)], bb.WHITE, 10, seed=15)
+    bb.chalk(page, [(1060, 290), (1148, 290)], bb.PINK, 11, seed=16)
+    for u, v in ((1064, 1082), (1086, 1096), (1108, 1110), (1142, 1126)):
+        bb.chalk(page, [(u, 298), (v, 364)], bb.WHITE, 5, seed=u)
+    bb.tidy(paper)
+    parts = [
+        _group("back-art", (0, 0, 1280, 720), "\n".join(paper.paths()), extra_attrs='data-pptx-role="decoration"'),
+        _group("headline", (52, first - size, 470, step * (len(title) - 1) + size * 1.34), _text_lines(60, first, size, bb.WHITE, title, line_step=step, weight=900, font_family=_role_font_stack(style, "display"))),
+        _group("subtitle", (52, below - 30, 470, 40 * len(subtitle) + 4), _text_lines(62, below, 28, bb.WHITE, subtitle, line_step=40, weight=700, font_family=_role_font_stack(style, "body"))),
+    ]
+    return _svg_document(style, sample, "cover", "\n".join(parts))
+
+
+def _flagship_blackboard_data(style: dict[str, Any], sample: SampleContent) -> str:
+    p, english = _palette(style), _is_english(sample.language)
+    note = "The higher the column, the larger the number. Sample figures" if english else "柱子多高，数就多大；示例数据，仅用于比较风格"
+    names = ('Ops', 'Product', 'Market', 'Support') if english else ('运营', '产品', '市场', '客服')
+    title = _wrap_text(sample.points[0] or sample.content_heading, 1130, 52, max_lines=2)
+    top = 70 * len(title) + 46
+    parts = [
+        _group("headline", (56, 44, 1168, 70 * len(title) + 2), _text_lines(60, 98, 52, p["text"], title, line_step=70, weight=900, font_family=_role_font_stack(style, "heading"))),
+        _ink_material(style, material="chalkbars", id="numbers-diagram", box=[110, top + 6, 1060, 644 - top], focus=4, items=[{"name": n, "value": v} for n, v in zip(names, (5, 4, 3, 2))]),
+        _group("footer", (56, 666, 900, 36), _text(60, 692, 22, p["text"], note, weight=400, font_family=_role_font_stack(style, "caption")), extra_attrs='data-pptx-role="footer"'),
+    ]
+    return _svg_document(style, sample, "content", "\n".join(parts))
+
+
+def _flagship_blackboard_media(style: dict[str, Any], sample: SampleContent) -> str:
+    import blackboard_shapes as bb  # noqa: PLC0415 - only this style draws with it
+    from cyanotype_shapes import Print  # noqa: PLC0415
+
+    p, points = _palette(style), [text for text in sample.points if text][:3] or [sample.content_heading]
+    title = _wrap_text(sample.content_heading, 1130, 56, max_lines=2)
+    top = 150 if len(title) == 1 else 222
+    parts = [_group("headline", (56, 44, 1168, 74 * len(title) + 12), _text_lines(60, 102, 56, p["text"], title, line_step=74, weight=900, font_family=_role_font_stack(style, "heading")))]
+    paper, row = Print(), (690 - top) / 3
+    for i in range(len(points)):
+        foot = top + row * (i + 1) - 22
+        size = min(150, row - 20)
+        bb.small(paper, 200, foot - size * .46, size / 2, on=i == 0)
+        paper.rect(56, foot, 1164, 3, p["border"])
+    bb.tidy(paper)
+    parts.append(_group("back-things", (52, top - 6, 1172, 700 - top), "\n".join(paper.paths()), extra_attrs='data-pptx-role="decoration"'))
+    for i, text in enumerate(points):
+        lines = _wrap_text(text, 840, 32, max_lines=2)
+        first = top + row * (i + 0.5) + 6 - 22 * (len(lines) - 1)
+        parts.append(_group(f"point-{i + 1}", (368, first - 36, 846, 44 * len(lines) + 6), _text_lines(372, first, 32, p["text"], lines, line_step=44, weight=700, font_family=_role_font_stack(style, "body"))))
+    return _svg_document(style, sample, "content", "\n".join(parts))
+
+
 _FLAGSHIP_BUILDERS: dict[str, tuple[Any, Any, Any]] = {
     "keynote-apple": (_flagship_apple_cover, _flagship_apple_data, _flagship_apple_media),
     "editorial-magazine": (_flagship_editorial_cover, _flagship_editorial_data, _flagship_editorial_media),
@@ -12872,6 +12945,7 @@ _FLAGSHIP_BUILDERS: dict[str, tuple[Any, Any, Any]] = {
     "disco": (_flagship_disco_cover, _flagship_disco_data, _flagship_disco_media),
     "zengarden": (_flagship_zengarden_cover, _flagship_zengarden_data, _flagship_zengarden_media),
     "radarscope": (_flagship_radarscope_cover, _flagship_radarscope_data, _flagship_radarscope_media),
+    "blackboard": (_flagship_blackboard_cover, _flagship_blackboard_data, _flagship_blackboard_media),
 }
 
 _FLAGSHIP_BY_VISUAL_STYLE: dict[str, str] = {

@@ -208,6 +208,7 @@ $PY "$CK" render "$DECK/charts/03_sales.json" --style "$DECK/style.json" \
 - `disco` 比大小用画材 `discocolumns`（2–7 根灯柱，爬多高数就多大），数个数用 `discocount`（亮着的算数，暗着的不算），走到哪一步用 `discolamps`（2–6 步，灯亮到第几盏）；其余用普通图表，平涂。
 - `zengarden` 比大小用画材 `zenstones`（2–7 块立石，多高数就多大），数个数用 `zenpebbles`（圈里有石头的算数，空的不算），走到哪一步用 `zenpath`（2–6 步，红石头是现在这步）；其余用普通图表，平涂。
 - `radarscope` 比大小用画材 `radarheights`（2–7 个亮点，升多高数就多大），数个数用 `radarcount`（亮着的算数，灭着的不算），走到哪一步用 `radarsweep`（2–6 步，扫描线扫到第几块屏）；其余用普通图表，平涂。
+- `blackboard` 比大小用画材 `chalkbars`（2–7 根涂满的柱子，多高数就多大），数个数用 `chalkstars`（涂满的星算数，空心的不算），走到哪一步用 `chalkhouse`（2–6 步，一步添几笔，新添的是黄的）；其余用普通图表，平涂。
 - `riso-duotone` 每图最多 6 项，重点项印成蓝与珊瑚叠出的深色，其余项印珊瑚网点。
 - `swiss-data` 每张数据页左下角要写来源和口径。
 
