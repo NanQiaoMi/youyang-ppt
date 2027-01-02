@@ -165,6 +165,7 @@ FLAGSHIP_NAMES = (
     "zengarden",
     "radarscope",
     "blackboard",
+    "stickies",
 )
 
 LEGACY_NAMES = (
@@ -2127,6 +2128,20 @@ EXPECTED_FLAGSHIP = {
         "motion": "claude",
         "dna_doc": "references/styles/blackboard.md",
     },
+    "stickies": {
+        "visual_style": "vintage-poster",
+        "mode": "narrative",
+        "bg": "#DCE6EA",
+        "text": "#1E2A3A",
+        "muted": "#435266",
+        "accent": "#C01F49",
+        "surface": "#FFFFFF",
+        "border": "#4F6473",
+        "latin": "Inter",
+        "cjk": "Noto Sans SC",
+        "motion": "claude",
+        "dna_doc": "references/styles/stickies.md",
+    },
     "ink-space": {
         "visual_style": "ink-notes",
         "mode": "narrative",
@@ -2920,6 +2935,7 @@ def test_flagship_presets_latin_first_font_stacks_and_edge_fade_defaults():
         "zengarden": False,
         "radarscope": False,
         "blackboard": False,
+        "stickies": False,
         "longshadow": False,
         "figureground": False,
         "typescale": False,

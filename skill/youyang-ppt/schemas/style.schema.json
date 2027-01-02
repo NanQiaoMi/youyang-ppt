@@ -576,6 +576,9 @@
             "approach": {
               "type": "number"
             },
+            "one-note-each": {
+              "type": "number"
+            },
             "draw-to-teach": {
               "type": "number"
             },

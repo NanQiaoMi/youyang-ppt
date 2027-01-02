@@ -1,0 +1,361 @@
+{
+  "version": 1,
+  "status": "reviewed",
+  "sources": [
+    {
+      "id": "s1",
+      "path": "sources/input.md",
+      "sha256": "c06aa548d52ed3a86c6230dfbe318543ddb08e7e30fc648e208d84a83eec8f9b"
+    }
+  ],
+  "deck": {
+    "thesis": "日活下滑主因是打卡入口被藏深",
+    "tone": [
+      "analytical",
+      "urgent"
+    ],
+    "data_density": 22.22,
+    "quote_ratio": 0.0,
+    "image_availability": "none"
+  },
+  "units": [
+    {
+      "id": "u01",
+      "source": "s1",
+      "lines": [
+        3,
+        3
+      ],
+      "section": "周三产品会纪要（速记，未整理）",
+      "excerpt": "本文为虚构评测材料，团队、人名与数据均为编造，仅用于 deck-designer 评测。",
+      "shape": "claim",
+      "weight": "detail",
+      "emotion": "neutral",
+      "numbers": [],
+      "must_keep": []
+    },
+    {
+      "id": "u02",
+      "source": "s1",
+      "lines": [
+        5,
+        5
+      ],
+      "section": "周三产品会纪要（速记，未整理）",
+      "excerpt": "参会：阿杰、小雯、老周、Mia、我（记录）",
+      "shape": "claim",
+      "weight": "detail",
+      "emotion": "neutral",
+      "numbers": [],
+      "must_keep": []
+    },
+    {
+      "id": "u03",
+      "source": "s1",
+      "lines": [
+        7,
+        7
+      ],
+      "section": "周三产品会纪要（速记，未整理）",
+      "excerpt": "阿杰先说了下上周的数，App 日活 3.2 万，比上上周掉了 9%，主要是安卓那边，iOS 基本持平",
+      "shape": "quantity",
+      "weight": "core",
+      "emotion": "warning",
+      "numbers": [
+        {
+          "raw": "3.2 万",
+          "value": "3.2",
+          "unit": "万",
+          "context": "App 日活 3.2 万"
+        },
+        {
+          "raw": "9%",
+          "value": "9",
+          "unit": "%",
+          "context": "比上上周掉了 9%"
+        }
+      ],
+      "must_keep": [
+        0
+      ]
+    },
+    {
+      "id": "u04",
+      "source": "s1",
+      "lines": [
+        8,
+        8
+      ],
+      "section": "周三产品会纪要（速记，未整理）",
+      "excerpt": "小雯：掉的原因她看了下，应该是 4.8 版本把\"每日打卡\"入口挪到二级菜单了，打卡人数直接腰斩（从 1.1 万到 5,400 左右）",
+      "shape": "trend",
+      "weight": "core",
+      "emotion": "warning",
+      "numbers": [
+        {
+          "raw": "4.8",
+          "value": "4.8",
+          "unit": "",
+          "context": "应该是 4.8 版本把\"每日打卡\"入口挪到二级菜单了"
+        },
+        {
+          "raw": "1.1 万",
+          "value": "1.1",
+          "unit": "万",
+          "context": "打卡人数直接腰斩（从 1.1 万到 5,400 左右）"
+        },
+        {
+          "raw": "5,400",
+          "value": "5400",
+          "unit": "",
+          "context": "打卡人数直接腰斩（从 1.1 万到 5,400 左右）"
+        }
+      ],
+      "must_keep": [
+        1
+      ]
+    },
+    {
+      "id": "u05",
+      "source": "s1",
+      "lines": [
+        9,
+        9
+      ],
+      "section": "周三产品会纪要（速记，未整理）",
+      "excerpt": "老周觉得不全是这个原因，同期竞品在搞活动，可能也有影响，但他也同意打卡入口那个影响最大",
+      "shape": "causal",
+      "weight": "support",
+      "emotion": "neutral",
+      "numbers": [],
+      "must_keep": []
+    },
+    {
+      "id": "u06",
+      "source": "s1",
+      "lines": [
+        10,
+        10
+      ],
+      "section": "周三产品会纪要（速记，未整理）",
+      "excerpt": "Mia 问能不能直接把入口挪回来 → 小雯说可以，但设计那边当时挪的原因是首页太挤，要一起考虑",
+      "shape": "causal",
+      "weight": "core",
+      "emotion": "aspiration",
+      "numbers": [],
+      "must_keep": []
+    },
+    {
+      "id": "u07",
+      "source": "s1",
+      "lines": [
+        11,
+        11
+      ],
+      "section": "周三产品会纪要（速记，未整理）",
+      "excerpt": "讨论了大概 20 分钟首页改版的事，没结论，结论是下周单独开会",
+      "shape": "quantity",
+      "weight": "support",
+      "emotion": "neutral",
+      "numbers": [
+        {
+          "raw": "20 分钟",
+          "value": "20",
+          "unit": "分钟",
+          "context": "讨论了大概 20 分钟首页改版的事"
+        }
+      ],
+      "must_keep": []
+    },
+    {
+      "id": "u08",
+      "source": "s1",
+      "lines": [
+        12,
+        12
+      ],
+      "section": "周三产品会纪要（速记，未整理）",
+      "excerpt": "然后说到会员，付费会员现在 2,870 人，转化率 1.8%，老周说行业平均大概 3% 左右，我们偏低",
+      "shape": "comparison",
+      "weight": "core",
+      "emotion": "warning",
+      "numbers": [
+        {
+          "raw": "2,870 人",
+          "value": "2870",
+          "unit": "人",
+          "context": "付费会员现在 2,870 人"
+        },
+        {
+          "raw": "1.8%",
+          "value": "1.8",
+          "unit": "%",
+          "context": "转化率 1.8%"
+        },
+        {
+          "raw": "3%",
+          "value": "3",
+          "unit": "%",
+          "context": "老周说行业平均大概 3% 左右"
+        }
+      ],
+      "must_keep": [
+        2
+      ]
+    },
+    {
+      "id": "u09",
+      "source": "s1",
+      "lines": [
+        13,
+        13
+      ],
+      "section": "周三产品会纪要（速记，未整理）",
+      "excerpt": "阿杰说付费页太长了，用户要往下划 4 屏才看到价格，他建议价格放第一屏",
+      "shape": "claim",
+      "weight": "core",
+      "emotion": "aspiration",
+      "numbers": [],
+      "must_keep": [
+        3
+      ]
+    },
+    {
+      "id": "u10",
+      "source": "s1",
+      "lines": [
+        14,
+        14
+      ],
+      "section": "周三产品会纪要（速记，未整理）",
+      "excerpt": "小雯担心直接放价格会吓跑人，Mia 说可以 A/B 测一下",
+      "shape": "claim",
+      "weight": "core",
+      "emotion": "aspiration",
+      "numbers": [],
+      "must_keep": []
+    },
+    {
+      "id": "u11",
+      "source": "s1",
+      "lines": [
+        15,
+        15
+      ],
+      "section": "周三产品会纪要（速记，未整理）",
+      "excerpt": "决定：付费页做 A/B，方案 B 价格放第一屏，跑两周，看转化",
+      "shape": "claim",
+      "weight": "core",
+      "emotion": "neutral",
+      "numbers": [],
+      "must_keep": [
+        3
+      ]
+    },
+    {
+      "id": "u12",
+      "source": "s1",
+      "lines": [
+        16,
+        16
+      ],
+      "section": "周三产品会纪要（速记，未整理）",
+      "excerpt": "还有一个事，客服反馈最近\"无法同步\"投诉很多，上周 46 条，之前一般一周 10 条左右，老周说是服务器迁移的后遗症，这周五之前修好",
+      "shape": "comparison",
+      "weight": "core",
+      "emotion": "warning",
+      "numbers": [
+        {
+          "raw": "46 条",
+          "value": "46",
+          "unit": "条",
+          "context": "上周 46 条"
+        },
+        {
+          "raw": "10 条",
+          "value": "10",
+          "unit": "条",
+          "context": "之前一般一周 10 条左右"
+        }
+      ],
+      "must_keep": [
+        4
+      ]
+    },
+    {
+      "id": "u13",
+      "source": "s1",
+      "lines": [
+        17,
+        17
+      ],
+      "section": "周三产品会纪要（速记，未整理）",
+      "excerpt": "最后定了几个 todo：",
+      "shape": "claim",
+      "weight": "detail",
+      "emotion": "neutral",
+      "numbers": [],
+      "must_keep": []
+    },
+    {
+      "id": "u14",
+      "source": "s1",
+      "lines": [
+        22,
+        22
+      ],
+      "section": "周三产品会纪要（速记，未整理）",
+      "excerpt": "下次会：下周三同一时间",
+      "shape": "claim",
+      "weight": "detail",
+      "emotion": "neutral",
+      "numbers": [],
+      "must_keep": []
+    },
+    {
+      "id": "u15",
+      "source": "s1",
+      "lines": [
+        23,
+        23
+      ],
+      "section": "周三产品会纪要（速记，未整理）",
+      "excerpt": "哦对，老周提了一句 Q4 目标日活 4 万，要不要调整下周再说",
+      "shape": "quantity",
+      "weight": "support",
+      "emotion": "aspiration",
+      "numbers": [
+        {
+          "raw": "4 万",
+          "value": "4",
+          "unit": "万",
+          "context": "老周提了一句 Q4 目标日活 4 万"
+        }
+      ],
+      "must_keep": []
+    },
+    {
+      "id": "u16",
+      "source": "s1",
+      "lines": [
+        18,
+        21
+      ],
+      "section": "周三产品会纪要（速记，未整理）",
+      "excerpt": "小雯：周五前出打卡入口回到首页的方案（两个版本）\n阿杰：付费页 A/B 下周一上线\n老周：同步问题周五前修复，修完发公告\nMia：约设计下周二开首页改版会",
+      "shape": "parallel",
+      "weight": "core",
+      "emotion": "tension",
+      "numbers": [],
+      "must_keep": [
+        5
+      ],
+      "items": [
+        "小雯：周五前出打卡入口回到首页的方案（两个版本）",
+        "阿杰：付费页 A/B 下周一上线",
+        "老周：同步问题周五前修复，修完发公告",
+        "Mia：约设计下周二开首页改版会"
+      ]
+    }
+  ]
+}
