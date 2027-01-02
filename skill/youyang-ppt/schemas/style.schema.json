@@ -576,6 +576,9 @@
             "approach": {
               "type": "number"
             },
+            "one-tile-short": {
+              "type": "number"
+            },
             "piece-it-back": {
               "type": "number"
             },

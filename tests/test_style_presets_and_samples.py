@@ -167,6 +167,7 @@ FLAGSHIP_NAMES = (
     "blackboard",
     "stickies",
     "fossil",
+    "mahjong",
 )
 
 LEGACY_NAMES = (
@@ -2157,6 +2158,20 @@ EXPECTED_FLAGSHIP = {
         "motion": "claude",
         "dna_doc": "references/styles/fossil.md",
     },
+    "mahjong": {
+        "visual_style": "vintage-poster",
+        "mode": "narrative",
+        "bg": "#F6B8A0",
+        "text": "#26221F",
+        "muted": "#5B3A30",
+        "accent": "#A3131F",
+        "surface": "#FFF9EA",
+        "border": "#783B2D",
+        "latin": "Inter",
+        "cjk": "Noto Sans SC",
+        "motion": "claude",
+        "dna_doc": "references/styles/mahjong.md",
+    },
     "ink-space": {
         "visual_style": "ink-notes",
         "mode": "narrative",
@@ -2952,6 +2967,7 @@ def test_flagship_presets_latin_first_font_stacks_and_edge_fade_defaults():
         "blackboard": False,
         "stickies": False,
         "fossil": False,
+        "mahjong": False,
         "longshadow": False,
         "figureground": False,
         "typescale": False,

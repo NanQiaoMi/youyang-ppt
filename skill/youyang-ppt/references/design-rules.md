@@ -199,7 +199,7 @@ anchor → breathing → breathing → dense → breathing → anchor
 - **色块里的内容上下均衡**：下方比上方多空出色块高度的 20% 以上，报 `CONTENT_VERTICAL_BALANCE`（`kind: colour_block`）。把内容放到中间、放大，或缩短色块。
 - **每一栏都要撑得住**：一页分成左右几栏时，任何一栏（宽 ≥ 260px）的内容不能停在半路、下面空出 40% 以上的高度，报 `CONTENT_VERTICAL_BALANCE`（`kind: column_empty`）。放大内容、补上属于它的画面、让它对着另一栏居中，或者整页只留一栏。封面、章节页、大字报和引语页除外。整页空多空少不是问题，某一栏空一半才显得没做完。
 - **同一种图别一直用**：横条图（或竖柱）连续超过 2 页、或全套超过 3 页，报 `CHART_FORM_REPEAT`。换成更贴意思的画法：前后变化用斜线（`slope`），占比用"一格代表一个"，离目标的差距用一根条标出缺口，两个数直接用大字。
-- 这几条都随 `visual` 字段启用，阈值按 1192 张范例页校准（范例 0 误报），确有需要时在 `style.json` 的 `lint_overrides` 调整。
+- 这几条都随 `visual` 字段启用，阈值按 1200 张范例页校准（范例 0 误报），确有需要时在 `style.json` 的 `lint_overrides` 调整。
 
 ## 3. 颜色与对比度
 
